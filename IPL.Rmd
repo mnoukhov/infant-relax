@@ -317,6 +317,7 @@ Because the experimental method we designed is new, no identical benchmark exist
 hr <- read.csv("./data/IPL_hr_clean.csv")
 
 # mean-based analyses
+# not mean! very nice
 hr_lul_means <- hr %>%
   filter(lultrial == 1) %>%
   group_by(id) %>%
